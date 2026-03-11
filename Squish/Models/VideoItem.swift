@@ -1,6 +1,7 @@
 import Foundation
 
 @Observable
+@MainActor
 final class VideoItem: Identifiable {
     let id = UUID()
     let url: URL
